@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: meetmind
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/meeting_ai
+    username: postgres
+    password: postgres@1234
+
+  jpa:
+    hibernate:
+      ddl-auto: update       # Keep DB schema aligned with entities
+
+    show-sql: true           # Print generated SQL
+
+    properties:
+      hibernate:
+        format_sql: true     # Make printed SQL readable
+
+jwt:
+  secret: "aqwdzbxnghtiqoskcnbvaqtduxjcbbaklbnbzxyqitosuqcxm"
+  expiration: 3600000
+
+logging:
+  level:
+    org.springframework.security: DEBUG
+    org.springframework.web: DEBUG
+    com.sujith.meetmind: DEBUG
